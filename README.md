@@ -1,4 +1,11 @@
-## Hi there 👋
+##  👋 Hi, I’m @PrinceManuels
+
+👀 I’m interested in **database administration**, **backend engineering**, and **web and software development**.  
+💼 I’m currently working with **Django**, **Flask**, and **SQLAlchemy** to build scalable backend systems.  
+💞️ I’m looking to collaborate on **open-source projects** and **team-based web apps**.  
+📫 Reach me here on **GitHub** or say hi on any dev community platform or social media platform.  
+⚡ Fun fact:I write code with music blasting — and somehow debug faster that way.🎮  
+🎂 Oh, and I’m over 17.
 
 <!--
 **manuels-collab/manuels-collab** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
